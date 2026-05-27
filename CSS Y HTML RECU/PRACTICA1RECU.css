@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;/* Tipo de letra */
+    margin: 20px;/* Espacio exterior */
+}
+
+h1 {
+    color: rgb(0, 0, 0); /* Color del título principal */
+    text-align: center; /* Centrado */
+}
+
+h2 {
+    text-align: center; 
+    color: rgb(0, 0, 0); /* Color de subtítulos */
+}
+
+p {
+    text-align: center;
+    font-size: 16px; /* Tamaño del texto */
+}
+
+/* Configuración base de las tablas */
+table {
+    width: 50%; /* Ancho de la tabla */
+    border-collapse: collapse; /* Quita espacios entre bordes */
+    margin: auto;
+    margin-bottom: 20px; /* Espacio debajo */
+}
+
+th, td {
+    border: 1px solid black; /* Bordes */
+    padding: 10px; /* Espacio de dentro */
+    text-align: center; /* Texto centrado */
+}
+
+/* --- TABLA 1: COLORES DEL TIEMPO --- */
+.tabla-tiempo th {
+    background-color: rgb(102, 149, 194); /* Azul de la cabecera(TH) */
+}
+
+.tabla-tiempo td.lateral-azul {
+    background-color: rgb(102, 149, 194); /* Azul para la primera columna(TD) */
+}
+
+/* --- TABLA 2: COLORES DE MIKE Y TARA --- */
+.tabla-datos th.header-vacio {
+    background-color: transparent;
+    border-top: none;
+    border-left: none;
+}
+
+.tabla-datos td.lateral-azul {
+    background-color: rgb(102, 149, 194); /* Azul para la primera columna de la Tabla 2 */
+}
+
+/* Bloque de Mike (Verdes del PDF) */
+.mike-header {
+    background-color: darkseagreen;
+}
+.mike-sub {
+    background-color: darkseagreen;
+}
+.mike-data {
+    background-color: rgb(159, 211, 159);
+}
+
+/* Bloque de Tara (Corales del PDF) */
+.tara-header {
+    background-color: coral;
+}
+.tara-sub {
+    background-color: coral;
+}
+.tara-data {
+    background-color: rgb(255, 161, 127);
+}

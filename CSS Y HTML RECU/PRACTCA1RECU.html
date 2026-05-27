@@ -1,0 +1,76 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="utf-8"> 
+    <title>DIEGO - Práctica 1</title> <!-- Nombre que aparece en la pestaña del navegador -->
+    <link rel="stylesheet" href="PRACTICA1RECU.css">
+</head>
+<body>
+
+    <h1>Práctica 1</h1> <!-- Título principal -->
+
+    <h2>Tabla 1</h2> <!-- Subtítulo -->
+    <p>Esta es la primera tabla</p> <!-- Párrafo -->
+
+    <table class="tabla-tiempo"> <!--inicia la estructura de la tabla del tiempo, enlazándola con en el archivo CSS-->
+        <tr> <!-- fila -->
+            <th>Día</th> <!-- columna -->
+            <th>Hoy</th>
+            <th>Mañana</th>
+            <th>Viernes</th>
+        </tr>
+        <tr>
+            <td>Condición</td>
+            <td>Soleado</td>
+            <td>Mayormente Soleado</td>
+            <td>Parcialmente nublado</td>
+        </tr>
+        <tr>
+            <td>Temperatura</td>
+            <td>19ºC</td>
+            <td>17ºC</td>
+            <td>12ºC</td>
+        </tr>
+        <tr>
+            <td>Vientos</td>
+            <td>E 13 km/h</td>
+            <td>E 11 km/h</td>
+            <td>S 16 km/h</td>
+        </tr>
+    </table> <!-- fin de tabla-->
+
+
+    <h2>Tabla 2</h2>
+    <p>Esta es la segunda tabla</p>
+
+    <table class="tabla-datos"> <!--inicia la estructura de la tabla del tiempo, enlazándola con en el archivo CSS-->
+        <tr>
+            <th class="header-vacio"></th> <!-- Celda de esquina superior izquierda que está vacía y se conecta al CSS mediante su clase para camuflarse con el fondo de la página-->
+            <th colspan="2" class="mike-header">Mike</th> <!-- Celda de cabecera combinada para ocupar dos columnas de ancho que muestra el texto "Mike" y recibe su diseño verde desde el archivo CSS mediante su clase -->
+            <th colspan="2" class="tara-header">Tara</th> <!-- Celda de cabecera combinada para ocupar dos columnas de ancho que muestra el texto "Mike" y recibe su diseño verde desde el archivo CSS mediante su clase -->
+        </tr>
+        <tr>
+            <td class="col-lateral"></td> <!-- Celda de esquina superior izquierda que está vacía y se conecta al CSS mediante su clase para camuflarse con el fondo de la página-->
+            <td class="mike-sub">Primera Prueba</td> <!-- Celda común que contiene el título de la primera prueba de Mike y utiliza una clase de CSS para aplicarle su color verde de fondo -->
+            <td class="mike-sub">Segunda Prueba</td>
+            <td class="tara-sub">Primera Prueba</td>
+            <td class="tara-sub">Segunda Prueba</td>
+        </tr>
+        <tr>
+            <td class="col-lateral">Día 1</td>
+            <td class="mike-data">25 km</td> <!--  es igual que "mike- sub", con la diferencia de que esta ya no es una celda de subtítulo, sino una celda con los datos numéricos reales de la tabla -->
+            <td class="mike-data">38 km</td>
+            <td class="tara-data">28 km</td>
+            <td class="tara-data">37 km</td>
+        </tr>
+        <tr>
+            <td class="col-lateral">Día 2</td>
+            <td class="mike-data">22 km</td>
+            <td class="mike-data">35 km</td>
+            <td class="tara-data">30 km</td>
+            <td class="tara-data">35 km</td>
+        </tr>
+    </table>
+
+</body>
+</html>
